@@ -1,6 +1,6 @@
 FROM node:18-bullseye-slim
 
-LABEL org.opencontainers.image.source="https://github.com/keitahigaki-prog/sysdig-snyk-sca-demo"
+LABEL org.opencontainers.image.source="https://github.com/higakikeita/sysdig-snyk-sca-demo"
 LABEL org.opencontainers.image.title="sysdig-snyk-sca-demo"
 LABEL org.opencontainers.image.description="Sysdig x Snyk SCA enrichment verification demo app"
 
